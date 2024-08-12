@@ -1,0 +1,4 @@
+.venv/
+myvenv/
+config.bat
+node_modules
